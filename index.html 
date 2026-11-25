@@ -1,0 +1,64 @@
+<html> 
+<head>
+
+    <title>Innovations in Computer Science</title>
+    
+</head>
+
+<body>
+<h1>Innovations in Computer Science </h1>
+<p>
+  Welcome to my website! Computer science is an important part of our everyday lives. It helps people solve problems, develop new technologies, and improve different industries.
+</p>
+<p> 
+    This website explores four research areas in computer science and four industries that use computer science to improve their products and services.
+</p>
+
+<h2> Research Areas</h2>
+<ul>
+
+    <li>
+        <a href="artificial-intelligence.html">
+            Artificial Intelligence
+        </a>
+    </li>
+    
+    <li>
+        <a href="robotics.html">Robotics</a>
+    </li>
+
+    <li>
+        <a href="computer-vision.html">Computer Vision</a>
+    </li>
+
+    <li>
+        <a href="cybersecurity.html">Cybersecurity</a>
+    </li>
+</ul>
+
+<h2>Collaborater Industries</h2>
+<ul>
+    <li> 
+        <a href="automotive.html">Automotive</a>
+    </li>
+
+    <li>
+        <a href="education.html">Education</a>
+    </li>
+
+    <li>
+        <a href="banking-finance.html">Banking and Finance</a>
+    </li>
+
+    <li>
+        <a href="healthcare.html">Healthcare</a>
+    </li>
+</ul>
+
+<h2>Explore Computer Sciense</h2>
+<p>
+    Explore the different pages to learn how technology is changing the world and creating nw pooprtunities for the future.
+</p>
+    
+   </body>   
+</html>
